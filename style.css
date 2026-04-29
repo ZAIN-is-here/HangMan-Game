@@ -1,0 +1,144 @@
+/* Body */
+body {
+    background-color: #172f97;
+}
+
+/*Transition*/
+* {
+    transition: 0.5s ease;
+    box-sizing: border-box;
+}
+
+
+/* Heading */
+#heading {
+    color: red;
+    text-shadow: 0px 0px 30px red;
+    text-align: center;
+    font-size: 60px;
+}
+
+#heading:hover {
+    text-shadow: 0px 0px 40px red;
+    scale: 1.3;
+}
+
+/* Select One */
+#selectone {
+    color: white;
+    text-align: center;
+    text-shadow: 0px 0px 20px white;
+    font-size: 40px;
+}
+
+#selectone:hover {
+    text-shadow: 0px 0px 30px white;
+    scale: 1.1;
+}
+
+/* Buttons */
+#emd {
+    text-align: center;
+}
+
+#btn3more {
+    text-align: center;
+}
+
+#btn4more {
+    text-align: center;
+}
+
+#last {
+    text-align: center;
+}
+
+.btns {
+    text-align: center;
+    font-size: 70px;
+    margin-left: 20px;
+    border-radius: 13px;
+    padding: 6px;
+}
+
+#easy {
+    color: gold;
+    background: linear-gradient(to right, green, darkgreen);
+}
+
+#medium {
+    color: gold;
+    background: linear-gradient(to right, red, darkred);
+}
+
+#hard {
+    color: gold;
+    background: linear-gradient(to right, red, darkred);
+}
+
+#animal {
+    color: red;
+    background: linear-gradient(to right, orange, darkorange);
+}
+
+#country {
+    color: red;
+    background: linear-gradient(to right, blue, darkblue);
+}
+
+#fruit {
+    color: red;
+    background: #ffd698;
+}
+
+#minecraft {
+    color: red;
+    background-image: url(assets/images/minecraft.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#nature {
+    color: red;
+    background: linear-gradient(to right, #56ab2f, #a8e063);
+}
+
+#school {
+    color: darkgreen;
+    background: linear-gradient(to right, red, darkred);
+}
+
+#technology {
+    color: darkgreen;
+    background: linear-gradient(to right, red, darkred);
+}
+
+#all {
+    color: #987687;
+    background: linear-gradient(to right, #345634, #345639);
+}
+
+.btns:hover {
+    scale: 1.2;
+}
+
+.btns:active {
+    scale: 1.1;
+}
+
+/* Mobile Ui */
+@media (max-width: 400px) {
+    #heading {
+        font-size: 50px;
+    }
+
+    #selectone {
+        font-size: 40px;
+    }
+
+    .btns {
+        font-size: 30px;
+    }
+}

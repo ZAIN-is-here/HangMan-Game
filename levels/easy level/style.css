@@ -1,0 +1,142 @@
+/* Body */
+body {
+    background: linear-gradient(to right, green, darkgreen, green);
+}
+
+/* transition */
+* {
+    transition: 0.25s ease;
+    box-sizing: border-box;
+}
+
+/* Head */
+#heading {
+    color: gold;
+    text-align: center;
+    text-shadow: 0px 0px 7px red;
+    font-size: 70px;
+}
+
+#heading:hover {
+    scale: 1.1;
+    text-shadow: 0px 0px 30px red;
+}
+
+/* HangMan */
+#HangMan {
+    background: lightseagreen;
+    border: solid;
+    height: 400px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#head,
+#body,
+#legs {
+    color: gold;
+    text-align: center;
+    font-size: 69px;
+    margin-top: 1px;
+    text-shadow: 0px 0px 7px red;
+}
+
+#head:hover,
+#body:hover,
+#legs:hover {
+    scale: 1.04;
+    text-shadow: 0px 0px 30px red;
+}
+
+#head,
+#body,
+#legs {
+    transition: 0.4s ease;
+}
+
+/* Word */
+#word1 {
+    height: 100px;
+}
+
+#word2 {
+    font-size: 50px;
+    letter-spacing: 10px;
+    color: gold;
+    text-align: center;
+}
+
+#word2:hover {
+    scale: 1.1;
+}
+
+/* Buttons */
+#letters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.letter-btn {
+    color: gold;
+    background-color: transparent;
+    font-size: 50px;
+    width: 50px;
+    border: none;
+}
+
+.letter-btn:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.letter-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Level */
+#level {
+    text-align: center;
+    color: white;
+    text-shadow: 0px 0px 4px red;
+}
+
+#level:hover {
+    text-shadow: 0px 0px 10px red;
+    scale: 1.05;
+}
+
+/* Mobile Ui */
+@media (max-width: 400px) {
+    #heading {
+        font-size: 40px;
+    }
+
+    #HangMan {
+        height: 200px;
+    }
+
+    #head,
+    #body,
+    #legs {
+        font-size: 30px;
+    }
+
+    #word1 {
+        height: 50px;
+    }
+
+    #word2 {
+        font-size: 20px;
+        letter-spacing: 7px;
+    }
+
+    .letter-btn {
+        font-size: 20px;
+    }
+}
