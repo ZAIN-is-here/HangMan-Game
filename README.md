@@ -1,4 +1,4 @@
-# HangMan Gamw
+# HangMan Game
 
 A simple HangMan Game made with Html, Css, Javascript.
 
